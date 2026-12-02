@@ -17,6 +17,7 @@ const (
 	apstra611 = "6.1.1"
 	apstra612 = "6.1.2"
 	apstra620 = "6.2.0"
+	apstra621 = "6.2.1"
 )
 
 // Todo: find usages of these constraints, replace them with appropriately named compatibility.Constraints
@@ -33,5 +34,6 @@ func SupportedApiVersions() []string {
 		apstra611,
 		apstra612,
 		apstra620,
+		apstra621,
 	}
 }
