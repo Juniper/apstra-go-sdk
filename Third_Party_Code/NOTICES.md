@@ -469,8 +469,8 @@ SOFTWARE.
 ## golang.org/x/mod/semver
 
 * Name: golang.org/x/mod/semver
-* Version: v0.43.0
-* License: [BSD-3-Clause](https://cs.opensource.google/go/x/mod/+/v0.43.0:LICENSE)
+* Version: v0.44.0
+* License: [BSD-3-Clause](https://cs.opensource.google/go/x/mod/+/v0.44.0:LICENSE)
 
 ```
 Copyright 2009 The Go Authors.
