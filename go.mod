@@ -16,7 +16,7 @@ require (
 	github.com/stretchr/testify v1.11.1
 	golang.org/x/tools v0.53.0
 	google.golang.org/protobuf v1.36.11
-	mvdan.cc/gofumpt v0.10.0
+	mvdan.cc/gofumpt v0.12.0
 )
 
 require (
